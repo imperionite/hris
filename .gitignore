@@ -14,6 +14,9 @@
 !**/.env.example
 !**/.env.sample
 
+# SSL certificates
+backend/ssl/
+
 # ==========================================
 # DEPENDENCIES
 # ==========================================
