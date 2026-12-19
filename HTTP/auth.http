@@ -2,7 +2,7 @@
 POST https://dev-lab.moodlecloud.com/login/token.php
 Content-Type: application/x-www-form-urlencoded
 
-username=superadmin&password=axb123A+++&service=moodle_mobile_app
+username=sampleuser&password=samplepassword&service=moodle_mobile_app
 
 ###
 POST https://dev-lab.moodlecloud.com/webservice/rest/server.php
