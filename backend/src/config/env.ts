@@ -32,6 +32,9 @@ const envSchema = z.object({
   CA_PATH: z.string().min(1).default('ssl/ca.pem'),
 
   JWT_SECRET: z.string().min(32),
+  JWT_EXPIRES_IN: z.string().default('1h'),
+  MOODLE_URL: z.string().url(),
+  MOODLE_SERVICE: z.string().min(1).default('moodle_mobile_app'),
 });
 
 const parsed = envSchema.safeParse(process.env);

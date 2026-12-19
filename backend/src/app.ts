@@ -12,6 +12,8 @@ import { errorMiddleware } from './middleware/error.middleware.js';
 
 import pool from './config/database.js';
 
+import routes from './routes/index.js';
+
 const app = express();
 
 const allowedOrigins = env.FRONTEND_URL;
@@ -103,6 +105,9 @@ app.get('/api/v1/ready', async (_req, res) => {
     });
   }
 });
+
+// API routes
+app.use('/api/v1', routes);
 
 // Authentication routes will be registered here.
 // Employee routes will be registered here.

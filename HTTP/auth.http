@@ -1,0 +1,28 @@
+### Moodle user authentication
+POST https://dev-lab.moodlecloud.com/login/token.php
+Content-Type: application/x-www-form-urlencoded
+
+username=superadmin&password=axb123A+++&service=moodle_mobile_app
+
+###
+POST https://dev-lab.moodlecloud.com/webservice/rest/server.php
+Content-Type: application/x-www-form-urlencoded
+
+wstoken=3ce205233550e80d60c39522a32eb861&wsfunction=core_user_get_users_by_field&moodlewsrestformat=json&field=username&values[0]=hris_student1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
